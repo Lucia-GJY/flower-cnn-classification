@@ -1,0 +1,6 @@
+﻿,pred_daisy,pred_dandelion,pred_roses,pred_sunflowers,pred_tulips
+true_daisy,52,6,2,3,0
+true_dandelion,8,75,1,5,1
+true_roses,12,6,32,4,10
+true_sunflowers,7,5,0,56,2
+true_tulips,7,3,5,8,57
