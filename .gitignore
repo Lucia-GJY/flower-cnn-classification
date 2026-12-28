@@ -1,0 +1,32 @@
+# ===== Python 虚拟环境（体积大，不提交）=====
+.venv/
+venv/
+env/
+
+# ===== 数据集（220MB+，超过 GitHub 单文件 100MB 限制，不提交）=====
+# 数据按 README 中的步骤自行下载并运行 src/prepare_data.py 生成
+data/
+
+# ===== Python 缓存与编译文件 =====
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# ===== 模型权重（体积较大，不提交；训练结果的 csv/png 仍保留）=====
+outputs/*.pt
+outputs/*.pth
+outputs/*.ckpt
+
+# ===== IDE / 编辑器配置 =====
+.idea/
+.vscode/
+
+# ===== 系统文件 =====
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ===== 日志与临时文件 =====
+*.log
+*.tmp

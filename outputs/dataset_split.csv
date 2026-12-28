@@ -1,0 +1,16 @@
+﻿split,class_en,class_cn,count
+train,daisy,雏菊,507
+train,dandelion,蒲公英,718
+train,roses,玫瑰,513
+train,sunflowers,向日葵,559
+train,tulips,郁金香,639
+val,daisy,雏菊,63
+val,dandelion,蒲公英,90
+val,roses,玫瑰,64
+val,sunflowers,向日葵,70
+val,tulips,郁金香,80
+test,daisy,雏菊,63
+test,dandelion,蒲公英,90
+test,roses,玫瑰,64
+test,sunflowers,向日葵,70
+test,tulips,郁金香,80
